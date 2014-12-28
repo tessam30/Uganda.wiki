@@ -1,1 +1,3 @@
-Welcome to the Uganda wiki!  This is the central wiki for the Uganda livelihood analysis.  
+Welcome to the Uganda wiki!  This is the central wiki for the Uganda livelihood analysis. 
+
+![Uganda FTF Zones](http://www.feedthefuture.gov/sites/default/files/countries/images/map-uganda.png) 
