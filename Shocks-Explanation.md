@@ -1,6 +1,6 @@
 | id  | Shock                                                                                          | Shock Category | Freq |
 |-----|------------------------------------------------------------------------------------------------|----------------|------|
-| 101 | Drought/Irregular Rains                                                                        | weather        | 562  |
+| 101 | Drought/Irregular Rains                                                                        | drought  | 562  |
 | 102 | Floods                                                                                         | disaster       | 147  |
 | 103 | Landslides/Erosion                                                                             | disaster       | 17   |
 | 104 | Unusually High Level of Crop Pests & Disease                                                   | ag             | 61   |
