@@ -18,4 +18,4 @@
 | 116 | Conflict/Violence                                                                              | conflict       | 48   |
 | 117 | Fire                                                                                           | disaster       | 22   |
 | 118 | Other (Specify)                                                                                | other          | 58   |
-|     | Total                                                                                          |                | 1299 |
+|     | Total                                                                                          |                | 1,299 |
