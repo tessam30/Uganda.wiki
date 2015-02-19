@@ -1,0 +1,1 @@
+![Uganda Seasonal Calendar (source: FEWS NET)](http://www.fews.net/sites/default/files/styles/large/public/seasonal-calendar-uganda.png?itok=ka9niXoM)
