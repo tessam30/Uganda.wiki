@@ -1,2 +1,2 @@
 **Uganda Livelihood Vulnerability Analysis and Mapping**  
-[Home](https://github.com/tessam30/Uganda) | [FTF Home](http://www.feedthefuture.gov/country/uganda) | [Multi-year Strategy](https://www.feedthefuture.gov/sites/default/files/country/strategies/files/UgandaFTFMulti-YearStrategy.pdf) | [Survey Home](http://agrilinks.org/library/feed-future-bangladesh-integrated-household-survey-dataset)  
+[Home](https://github.com/tessam30/Uganda) | [FTF Home](http://www.feedthefuture.gov/country/uganda) | [Multi-year Strategy](https://www.feedthefuture.gov/sites/default/files/country/strategies/files/UgandaFTFMulti-YearStrategy.pdf) | [Survey Home](https://catalog.data.gov/dataset/feed-the-future-uganda-baseline-household-survey)  
