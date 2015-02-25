@@ -1,0 +1,10 @@
+### Running list of notes/steps to replicate the Uganda analysis conducted in ArcGIS.
+  
+**Creating Raster Mask**
+* Load the administrative boundaries
+* Load in LSMS jittered (or unjittered) GPS data
+* Create a 50 KM buffer around each household
+* Create a clipped version of that admin boundaries removing the major lakes (Victoria & Albert)
+* Clip the buffered LSMS layer with the administrative boundaries. 
+
+**Empirical Bayesian Kriging
