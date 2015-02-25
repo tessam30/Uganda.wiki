@@ -7,4 +7,4 @@
 * Create a clipped version of that admin boundaries removing the major lakes (Victoria & Albert)
 * Clip the buffered LSMS layer with the administrative boundaries. 
 
-**Empirical Bayesian Kriging
+**Empirical Bayesian Kriging  
