@@ -9,4 +9,4 @@
 
 **Empirical Bayesian Kriging  
 
-Boundaries added 2.26.15 to folder Dropbox/Uganda/Processing/GIS/bnd
+Boundaries added 2.26.15 to folder Dropbox/Uganda/Processing/GIS/bnd (brent)
