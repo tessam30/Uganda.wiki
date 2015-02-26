@@ -8,3 +8,5 @@
 * Clip the buffered LSMS layer with the administrative boundaries. 
 
 **Empirical Bayesian Kriging  
+
+Boundaries added 2.26.15 to folder Dropbox/Uganda/Processing/GIS/bnd
