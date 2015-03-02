@@ -10,8 +10,13 @@ The UNPS is a nationally representative, annual panel-survey carried out over tw
 
 To survey set the data in Stata use the following commmands:  
 ```{stata}
+* Merge in the data with sampling information
 mmerge HHID using "$hhdata\GSEC1.dta"
+
+* Keep records that match (at the HH level)
 keep if _m==3
+
+* Survey set the data to account for complex sampling design in variance calculations
 svyset comm [pweight=wgt10], strata(stratum) singleunit(centered)  
 ```
 
