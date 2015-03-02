@@ -8,4 +8,11 @@ The UNPS is a nationally representative, annual panel-survey carried out over tw
 | 2011/12 | 2,809    |          |  
 
 
+To survey set the data in Stata use the following commmands:  
+```{stata}
+mmerge HHID using "$hhdata\GSEC1.dta"
+keep if _m==3
+svyset comm [pweight=wgt10], strata(stratum) singleunit(centered)  
+```
+
 The UNPS [2009-10 Basic Information Document](http://siteresources.worldbank.org/INTLSMS/Resources/3358986-1233781970982/5800988-1265043582346/UNPS_2009_10_BID_rev_2014.pdf) contains detailed information on the UNPS survey design and methodology for the underlying calculation of the panel sampling weights.
