@@ -1,4 +1,6 @@
-The UNPS is a nationally representative, annual panel-survey carried out over twelve-months. The survey is conducted in two visits to account for the two cropping seasons of the country. Visits are normally done in six month intervals. The attrition/retention figures for the survey are below.
+The UNPS is a nationally representative, annual panel-survey carried out over twelve-months. The survey is conducted in two visits to account for the two cropping seasons of the country. Visits are normally done in six month intervals. The UNPS strata of representativeness include *(i) Kampala City, (ii) Other Urban Areas, (iii) Central Rural, (iv) Eastern Rural, (v) Western Rural, and (vi) Northern Rural*. 
+
+The attrition/retention figures for the survey are below.
 
 | Year    | Retained | Attrited |
 |---------|----------|----------|
